@@ -1,7 +1,7 @@
 {
   "name": "joy-of-energy",
   "devDependencies": {
-    "webpack": "5.96.1",
+    "webpack": "5.104.1",
     "webpack-cli": "5.1.4"
   },
   "dependencies": {
